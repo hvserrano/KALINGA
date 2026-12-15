@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Citizen Log In | Kalinga</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="logo">KALINGA</a>
+    <span class="topbar-note">Republic Digital ID</span>
+  </header>
+
+  <main class="login-page">
+    <form class="login-box" id="loginForm">
+      <h1>Citizen Log In</h1>
+      <p class="muted">Verify your identity to access your account and services.</p>
+
+      <label for="citizenId">Citizen ID Number</label>
+      <input type="text" id="citizenId" placeholder="0000-0000-0000">
+
+      <fieldset>
+        <legend>Assigned Sex by the Republic</legend>
+        <div class="sex-options">
+          <input type="radio" name="sex" id="sexM" value="M">
+          <label for="sexM">M</label>
+          <input type="radio" name="sex" id="sexF" value="F">
+          <label for="sexF">F</label>
+        </div>
+      </fieldset>
+      <p class="small-note">Only two options are recognized by the Republic.</p>
+
+      <p class="error" id="error" role="alert"></p>
+      <button type="submit" class="btn">CONTINUE</button>
+    </form>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

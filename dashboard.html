@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Dashboard | Kalinga</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="logo">KALINGA</a>
+    <span class="topbar-note">Logged in · <span id="who">Citizen</span></span>
+  </header>
+
+  <main class="dashboard" id="dashboard">
+    <h1>My Dashboard</h1>
+    <p class="muted">Magandang araw, mamamayan. Everything you need, in one place.</p>
+
+    <div class="card-grid">
+      <!-- Digital ID card -->
+      <section class="card id-card" aria-label="Digital ID card">
+        <img class="id-photo" id="idPhoto" src="images/male.jpeg" alt="Citizen ID photo" width="76" height="92">
+        <div>
+          <p class="label">Citizen ID</p>
+          <p class="value" id="idNumber">2076-0418-0915</p>
+          <p class="label">Assigned Sex</p>
+          <p class="value" id="idSex">—</p>
+          <p class="label">Status</p>
+          <p class="value" id="idStatus">Active</p>
+        </div>
+        <p class="seal">Republika · Kalinga ng Bayan</p>
+      </section>
+
+      <!-- Bank account -->
+      <section class="card">
+        <h2 class="label">Linked Bank Account</h2>
+        <p class="balance" id="balance">₱48,256.67</p>
+        <p class="label" id="balanceNote">Available balance</p>
+        <div class="alert" id="bankAlert" role="alert" hidden>
+          <strong>Funds transferred.</strong> Under the Family Protection Act, your account has been moved to your <strong>husband or closest male relative</strong>. Please refer to them. You may no longer access your funds.
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="card">
+        <h2 class="label">National Services</h2>
+        <ul class="services" id="services"></ul>
+      </section>
+    </div>
+
+    <p class="motto">Kalinga watches over every family.</p>
+  </main>
+
+  <!-- Hidden link to the resistance page -->
+  <a href="mayday.html" class="glitch" aria-label="Hidden link">▚</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
